@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">H2O</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="name">Name</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="welcome_text">Stay Hydrated!</string>
+    <string name="add_water">Add Water</string>
+    <string name="no_account">Dont have an account? Register</string>
+</resources>
+
+
+

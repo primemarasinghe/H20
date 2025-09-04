@@ -1,0 +1,7 @@
+<resources>
+    <color name="primaryColor">#3498DB</color>
+    <color name="secondaryColor">#85C1E9</color>
+    <color name="accentColor">#F1C40F</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
